@@ -48,7 +48,7 @@
     "json-stdio": "latest",
     "prepend-transform": "0.0.1016",
     "shortid": "^2.2.17",
-    "tar": "^7.5.22"
+    "tar": "^8.0.4"
   },
   "devDependencies": {
     "@types/async": "^2.0.49",
